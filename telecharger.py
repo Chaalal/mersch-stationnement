@@ -17,6 +17,7 @@ fichiers = {
     "population_2020-09.csv": POPULATION + "population-par-localite-population-per-locality/20201005-075227/rnrpp-population-commune-localite.csv",
     "population_2021-12.csv": POPULATION + "population-par-localite-population-per-locality/20220101-161944/rnrpp-population-commune-localite.csv",
     "population_2023-06.csv": POPULATION + "registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20230701-212202/rnrpp-population-commune-localite.csv",
+    "population_2026-09.csv": POPULATION + "registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20261002-141936/rnrpp-population-commune-localite.csv",
 }
 
 for nom, url in fichiers.items():
