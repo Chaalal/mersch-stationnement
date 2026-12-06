@@ -5,6 +5,8 @@ VEHICULES = "https://download.data.public.lu/resources/types-de-vehicules-par-lo
 POPULATION = "https://download.data.public.lu/resources/"
 
 fichiers = {
+    # Occupation des P+R CFL, relevée toutes les 10 min depuis le 1er décembre 2026 (projet odm-mersch-parking)
+    "pr_occupation.csv": "https://raw.githubusercontent.com/Chaalal/odm-mersch-parking/main/data/raw/pr_cfl/occupancy.csv",
     # Utilisation du sol pour les transports, relevé 2022 (MMTP) : 327 Mo, pas mis sur GitHub (trop lourd)
     "utilisation_sol_transports_2022.gpkg": "https://download.data.public.lu/resources/utilisation-du-sol-pour-les-transports-2022/20260715-070812/utilisation-du-sol-pour-les-transports-2022.gpkg",
     # Véhicules par localité (SNCA)
