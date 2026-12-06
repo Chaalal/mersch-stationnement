@@ -1,6 +1,6 @@
 from urllib.request import urlretrieve
 
-# Toutes les données viennent de data.public.lu (licence CC0)
+# Données de data.public.lu (licence CC0), sauf les relevés P+R, collectés par nous via l'API open data des CFL
 VEHICULES = "https://download.data.public.lu/resources/types-de-vehicules-par-localite/"
 POPULATION = "https://download.data.public.lu/resources/"
 
