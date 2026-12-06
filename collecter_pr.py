@@ -10,7 +10,7 @@ from urllib.request import urlopen
 # Lancer avec : python collecter_pr.py   (Ctrl + C pour arrêter)
 
 API = "https://pr-mobile-a.cfl.lu/OpenData/ParkAndRide/"
-FICHIER = "data/raw/pr_occupation.csv"
+FICHIER = "data/raw/pr_nouvelle_collecte.csv"  # fichier séparé, pour ne pas modifier les relevés de l'analyse
 COLONNES = ["timestamp_utc", "id", "name", "totalCapacity",
             "currentTotalOccupancy", "currentPMROccupancy", "currentECarOccupancy"]
 
